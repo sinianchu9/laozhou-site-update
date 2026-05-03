@@ -1,0 +1,4 @@
+interface:
+  display_name: "Lao Zhou Site Update"
+  short_description: "Lao Zhou rules for site content, SEO, GEO, and audit logs"
+  default_prompt: "Use $laozhou-site-update to collect, rewrite, classify, optimize, and audit content updates for the usdt-domain-guide site."
